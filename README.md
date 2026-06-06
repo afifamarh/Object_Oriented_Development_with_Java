@@ -53,7 +53,7 @@ This project enhanced my understanding of:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/afifamarh/assessment-feedback-system.git
+git clone https://github.com/afifamarh/assessment_feedback_system.git
 ```
 
 2. Open the project in your preferred Java IDE (IntelliJ IDEA, Eclipse, or NetBeans).
